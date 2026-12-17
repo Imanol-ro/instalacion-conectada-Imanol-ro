@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Propuesta de digitalización</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <style>
+    .menu-toggle { display: none; }
+    @media (max-width: 767px) {
+      .menu-toggle { display: block; }
+      .menu-links { display: none; position: absolute; left: 1rem; right: 1rem; top: 4.75rem; }
+      .menu-toggle:checked ~ .menu-links { display: block; }
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col bg-white text-slate-800">
+  <header class="fixed inset-x-0 top-0 z-50 border-b border-white/10 bg-slate-950/95 text-white backdrop-blur">
+    <div class="mx-auto flex h-[76px] max-w-7xl items-center justify-between px-5 lg:px-8">
+      <a href="index.html" class="flex items-center gap-3" aria-label="Inicio ARGIA">
+        <span class="grid h-10 w-10 place-items-center rounded-lg border border-emerald-400/40 bg-emerald-400/10"><strong class="text-emerald-400">A</strong></span>
+        <span><strong class="block text-lg leading-none">ARGIA</strong><span class="mt-1 block text-[10px] font-semibold uppercase tracking-[0.22em] text-emerald-400">Instalación Conectada</span></span>
+      </a>
+      <nav class="relative" aria-label="Menú principal">
+        <label for="menu-movil" class="menu-toggle cursor-pointer rounded-md border border-slate-700 p-2" aria-label="Abrir menú">☰</label>
+        <input id="menu-movil" type="checkbox" class="menu-toggle">
+        <div class="menu-links rounded-xl border border-slate-700 bg-slate-950 p-3 shadow-2xl md:flex md:items-center md:gap-7 md:border-0 md:bg-transparent md:p-0 md:shadow-none">
+          <a href="index.html" class="block rounded-md px-3 py-2 text-sm font-medium text-slate-300 hover:text-white md:px-0 md:py-1">Inicio</a>
+          <a href="nube.html" class="block rounded-md px-3 py-2 text-sm font-medium text-slate-300 hover:text-white md:px-0 md:py-1">La nube</a>
+          <a href="partes.html" class="block rounded-md px-3 py-2 text-sm font-medium text-slate-300 hover:text-white md:px-0 md:py-1">Partes</a>
+          <a href="instalacion.html" class="block rounded-md px-3 py-2 text-sm font-medium text-slate-300 hover:text-white md:px-0 md:py-1">Instalación conectada</a>
+          <a href="tecnologias.html" class="block rounded-md px-3 py-2 text-sm font-medium text-slate-300 hover:text-white md:px-0 md:py-1">Tecnologías</a>
+          <a href="propuesta.html" class="block rounded-md px-3 py-2 text-sm font-medium text-slate-300 hover:text-white md:px-0 md:py-1">Propuesta</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+  <main class="flex-1 pt-[76px]">
+    <section class="mx-auto max-w-7xl px-5 py-16 lg:px-8">
+      <h1 class="text-4xl font-black text-slate-950">Propuesta de digitalización</h1>
+    </section>
+  </main>
+  <footer class="bg-slate-950 text-slate-400">
+    <div class="mx-auto flex max-w-7xl flex-col justify-between gap-3 px-5 py-8 text-xs sm:flex-row sm:items-center lg:px-8">
+      <p>© 2026 ARGIA Instalaciones Eléctricas S.L.</p>
+      <p>Empresa ficticia creada con fines educativos.</p>
+    </div>
+  </footer>
+</body>
+</html>
